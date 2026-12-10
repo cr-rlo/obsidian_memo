@@ -1,0 +1,16 @@
+{
+  "attachmentFolderPath": "99. attachment",
+  "promptDelete": false,
+  "showLineNumber": false,
+  "trashOption": "system",
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "folder",
+  "newFileFolderPath": "00. inbox",
+  "showUnsupportedFiles": true,
+  "pdfExportSettings": {
+    "pageSize": "Letter",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 100
+  }
+}

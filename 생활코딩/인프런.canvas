@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"12a5a33c82cf31ea","type":"link","url":"https://colab.google/","x":-380,"y":-460,"width":380,"height":260},
+		{"id":"1e03f7ac1e5bee35","type":"file","file":"99. attachment/Pasted image 20251001141608.png","x":-380,"y":-700,"width":380,"height":214},
+		{"id":"72c19a706fd3b0ca","type":"file","file":"99. attachment/Pasted image 20250930160807.png","x":-380,"y":-960,"width":380,"height":214},
+		{"id":"8bcfc63716fc2202","type":"link","url":"https://zinee-world.tistory.com/424","x":120,"y":-900,"width":400,"height":400},
+		{"id":"0ea3aa9010703437","type":"link","url":"https://snack.expo.dev/","x":-380,"y":-160,"width":378,"height":280},
+		{"id":"469912d7388ffe18","type":"file","file":"99. attachment/Pasted image 20251001163953.png","x":-1080,"y":-593,"width":590,"height":332},
+		{"id":"02a43a8b01a9f977","type":"file","file":"99. attachment/Pasted image 20251001164016.png","x":-1080,"y":-160,"width":590,"height":332},
+		{"id":"6a4bf7f2c26d964a","type":"file","file":"99. attachment/Pasted image 20251001170021.png","x":-1080,"y":220,"width":924,"height":520},
+		{"id":"809fea1e5a97fe2b","type":"text","text":"usual course hope fluid torch purpose ring forward scissors sheriff peasant mercy\n\n메타마스크 비밀복구구문","x":-1060,"y":760,"width":330,"height":140},
+		{"id":"c305d40ac556f803","type":"text","text":"1. (비기술) 면접 질문\n우리 회사에는 왜 지원하셨나요?\n당신은 leader형인가요, follower형인가요?\n회사에서 하고 싶지 않은 업무를 할당 받는다면 어떻게 하시겠습니까?\n상사 또는 동료의 비리를 목격했다면 어떻게 하시겠습니까?\n동료가 코드를 엉망으로 짜 놓았다면 어떻게 하시겠습니까?\n대인관계에서 가장 중요하게 생각하는 것은 무엇입니까?\n협업했던 활동 중에 어떤 어려움이 있었고, 어떻게 극복하셨습니까?\n지원자를 왜 우리 회사에서 뽑아야 할까요?\n회사의 인재상 중 본인에게 해당하는 한가지와 이유에 대해 말해보세요.\n우리 회사의 단점이 무엇이라고 생각하십니까?\n상사와 의견 충돌이 있을 때, 어떻게 해결하시겠습니까?\n이 회사에 입사하기 위해 특별히 한 일이 무엇인가요?\n마지막으로 하고 싶은 말이 있나요?\n당사의 제품 및 서비스를 이용한 경험이 있습니까? 있다면 느낀점, 장단점에 대해서 말씀해 주세요.\n최근에 감명깊게 읽은 책은 무엇입니까?\n존경하는 인물은 누구입니까? 또는 개발자로서 롤모델은 누구입니까?\n프로젝트에서 동료 간 의견 차이를 어떻게 해결하시겠습니까?\n2. 기술 면접 질문\n형상 관리 도구는 왜 사용하고, 어떤 종류가 있으며, 이중에서 사용해보신 툴에 대해 자세하게 언급해주세요.\n시간을 드릴테니 구축해보신 서비스 네트워크 구조에 대해 기술해주세요. 가능하시면 그림으로 표현해주세요.\n해시 알고리즘이란 무엇입니까?\n연결리스트와 배열의 차이는 무엇입니까?\n알고 있거나 사용해본 디자인 패턴에 대해서 설명해 주세요.\nMVC(Python이라면 MTV)에 대해 설명해 주세요.\n웹 브라우저의 렌더링 순서에 대해 설명해 주세요.\nString, String Buffer, String Builder의 차이를 설명해 주세요.\n직렬화, Serialize란 무엇입니까?\n정적 할당과 동적 할당의 차이를 설명해 주세요.\n프로세스와 스레드 차이에 대해 설명해 주세요.\n데이터베이스 정규화란 무엇이고 왜 하는 것입니까?\nCSS에서 display 속성과 각 요소들에 대해서 설명해 주세요.\n교착상태란 무엇이고 4가지 조건에 대해 설명해 주세요.\n알고 있는 자료구조에 대해서 설명해 주세요.\nDFS와 BFS란 무엇이고 둘의 차이를 설명해 주세요.\nCDN의 장단점에 대해 설명해 주세요.\nJavaScript의 ES6 이후 추가된 기능은 무엇이 있습니까?\n대규모 트래픽을 감당할 서비스를 구축할 때 설계를 어떻게 해야 할까요? 시간을 드릴테니 아는 만큼 기술해 주세요.\n사용해본 Open Source 중 하나를 골라 특징과 장점 및 단점을 설명해주세요.\n힙 메모리 영역과 스택 메모리 영역의 차이를 설명해 주세요.\n사용해본 언어들과 각 언어들의 차이점에 대해서 설명해 주세요.\n가장 선호하는 프로그래밍 언어와 그 이유를 설명해 주세요.\n클래스 외에 인터페이스가 존재하는 이유는 무엇입니까?\nNoSQL이란 무엇입니까? 사용해본 경험이 있습니까?\n3. 이력서 or github 기반 질문\n이력서에 ○○ 프로젝트를 했다고 하셨는데, 어떤 부분을 어느 정도로 기여하셨을까요?\n○○ 프로젝트에서 ○○기술을 사용하셨군요. ○○ 기술을 왜 사용하셨죠?\n모든 프로젝트가 Python 프로젝트에만 초점이 맞춰져 있는데 회사에서 JAVA 프로젝트를 해야한다면 어떻게 하시겠어요?\n해당 코드에서 ○○디자인 패턴을 사용한 이유가 무엇인가요?\n해당 코드에 ○○를 사용한 이유가 무엇인가요?\n해당 코드의 시간복잡도가 높은 것 같은데 어떻게 생각하시나요? (보통 비효율적인 코드를 작성했을 때)\n프로젝트 중에서 최적화를 수행했던 경험에 대해서 말씀해 주세요.\n프로젝트 수행 중 동료들 간의 의견 차이를 해결한 경험을 말씀해 주세요.\n4. 참고사항\n한국에서 가장 주목받고 있는 인공지능 회사 VoyagerX의 면접질문(공개가 되어 있기 때문에 텍스트를 옮기진 않겠습니다.)\n\nCareer at VoyagerX","x":280,"y":80,"width":250,"height":300}
+	],
+	"edges":[
+		{"id":"4b2a1a317e4b404e","fromNode":"1e03f7ac1e5bee35","fromSide":"right","toNode":"8bcfc63716fc2202","toSide":"left"},
+		{"id":"f556977d26ff51cb","fromNode":"12a5a33c82cf31ea","fromSide":"right","toNode":"0ea3aa9010703437","toSide":"right"},
+		{"id":"725e497d3c41e874","fromNode":"12a5a33c82cf31ea","fromSide":"left","toNode":"469912d7388ffe18","toSide":"right"},
+		{"id":"7277d542198ed798","fromNode":"12a5a33c82cf31ea","fromSide":"left","toNode":"02a43a8b01a9f977","toSide":"right"},
+		{"id":"18cb572dc33966e3","fromNode":"469912d7388ffe18","fromSide":"bottom","toNode":"02a43a8b01a9f977","toSide":"top"}
+	]
+}
